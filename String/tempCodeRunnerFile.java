@@ -1,0 +1,1 @@
+int newNum = reverse(num);
